@@ -212,31 +212,6 @@ datalens-analytics/
 
 ---
 
-## 📸 Screenshots
-
-> *Add screenshots of your running app here*
-
-| Upload & EDA | Visualizations | Custom Builder |
-|---|---|---|
-| ![EDA]() | ![Charts]() | ![Builder]() |
-
-| Clustering | Time Series | Export |
-|---|---|---|
-| ![Cluster]() | ![TS]() | ![Export]() |
-
----
-
-## 🎓 Academic Context
-
-| Field | Detail |
-|-------|--------|
-| Course | AIN-375L — Data Visualization Lab |
-| University | Iqra University, Islamabad |
-| Semester | Spring 2026 |
-| Type | Open Ended Lab (OEL) |
-| Instructor | Abdul Baqi Malik |
-
----
 
 ## 📄 License
 
